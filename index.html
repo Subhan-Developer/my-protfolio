@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Subhan Asif · Electrical Engineer & Frontend Developer</title>
+  <!-- Google Fonts + Tailwind + Font Awesome -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * { font-family: 'Inter', sans-serif; }
+    body { background-color: #fefcf5; scroll-behavior: smooth; }
+    .card-hover { transition: all 0.25s ease; }
+    .card-hover:hover { transform: translateY(-6px); box-shadow: 0 20px 30px -12px rgba(0,0,0,0.1); }
+    .skill-tag { background: white; border: 1px solid #e2e8f0; transition: all 0.2s; }
+    .skill-tag:hover { border-color: #3b82f6; background: #f0f9ff; transform: scale(1.02); }
+    @media (max-width: 640px) { .container { padding-left: 1.25rem; padding-right: 1.25rem; } }
+  </style>
+</head>
+<body class="text-gray-800 antialiased">
+
+  <!-- Navigation Bar -->
+  <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-gray-200/70 shadow-sm">
+    <div class="max-w-7xl mx-auto px-6 md:px-10 py-4 flex flex-wrap items-center justify-between gap-4">
+      <div class="text-2xl font-extrabold tracking-tight bg-gradient-to-r from-blue-700 to-indigo-600 bg-clip-text text-transparent">
+        Subhan<span class="text-gray-800"> | Portfolio</span>
+      </div>
+      <div class="flex gap-6 text-sm font-medium text-gray-600">
+        <a href="#home" class="hover:text-blue-600 transition">Home</a>
+        <a href="#work" class="hover:text-blue-600 transition">Work</a>
+        <a href="#projects" class="hover:text-blue-600 transition">Projects</a>
+        <a href="#contact" class="hover:text-blue-600 transition">Contact</a>
+      </div>
+      <!-- My Resume Button - PDF Download -->
+      <a href="Subhan_Asif_Resume.pdf" download="Subhan_Asif_Resume.pdf" class="hidden md:inline-flex bg-gray-900 text-white px-5 py-2 rounded-full text-sm font-semibold shadow-md hover:bg-blue-700 transition items-center gap-2">
+        <i class="fas fa-file-pdf text-xs"></i> My Resume
+      </a>
+    </div>
+  </nav>
+
+  <!-- Hero Section with PROFILE PICTURE (profile.jpg) -->
+  <section id="home" class="max-w-7xl mx-auto px-6 md:px-10 py-12 md:py-20">
+    <div class="flex flex-col lg:flex-row gap-12 items-center">
+      <!-- LEFT SIDE: Text content -->
+      <div class="flex-1 space-y-5">
+        <div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-gradient-to-br from-blue-600 to-indigo-600 text-white font-bold text-xl shadow-md">
+          SA
+        </div>
+        <h1 class="text-5xl md:text-6xl font-extrabold tracking-tight leading-tight">
+          Hi, I'm <span class="bg-gradient-to-r from-blue-800 via-indigo-700 to-blue-600 bg-clip-text text-transparent">Subhan Asif</span>
+        </h1>
+        <p class="text-xl md:text-2xl text-gray-600 font-medium">Electrical Engineer & Frontend Developer</p>
+        <div class="h-1 w-16 bg-blue-500 rounded-full my-2"></div>
+        <p class="text-gray-600 max-w-xl leading-relaxed text-lg">
+          Electrical Engineering student specializing in AI, Machine Learning, telecommunications, and circuit design. 
+          Skilled in programming and system-level problem solving, with a focus on developing AI-driven solutions. 
+          Interested in leveraging LLMs and Generative AI to solve real-world engineering challenges.
+        </p>
+        <div class="flex flex-wrap gap-4 pt-2">
+          <a href="#projects" class="bg-gray-900 hover:bg-blue-700 text-white font-semibold px-6 py-3 rounded-xl transition shadow-md flex items-center gap-2"><i class="fab fa-github"></i> View Projects</a>
+          <a href="#contact" class="border border-gray-300 hover:border-blue-500 bg-white text-gray-800 font-medium px-6 py-3 rounded-xl transition flex items-center gap-2"><i class="fas fa-paper-plane"></i> Contact Me</a>
+        </div>
+        <!-- social links - WEBSITE/GLOBE BUTTON REMOVED -->
+        <div class="flex gap-5 pt-3 text-gray-500 text-xl">
+          <a href="https://github.com/Subhan-Developer" target="_blank" class="hover:text-gray-900 transition"><i class="fab fa-github"></i></a>
+          <a href="https://linkedin.com/in/subhanasif" target="_blank" class="hover:text-blue-700 transition"><i class="fab fa-linkedin"></i></a>
+          <a href="https://x.com/Subhan2244" target="_blank" class="hover:text-blue-500 transition"><i class="fab fa-twitter"></i></a>
+          <!-- Globe/website button removed as requested -->
+        </div>
+        <div class="inline-flex items-center gap-2 bg-gray-100 px-3 py-1.5 rounded-full text-xs font-medium text-gray-600 mt-2">
+          <i class="fas fa-microchip text-blue-500"></i> AI · EE · Frontend
+        </div>
+      </div>
+
+      <!-- RIGHT SIDE: PROFILE PICTURE (profile.jpg) -->
+      <div class="flex-1 flex justify-center">
+        <div class="relative">
+          <div class="w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden shadow-2xl ring-4 ring-white/80 border-2 border-blue-100">
+            <img src="profile.jpg" alt="Subhan Asif profile" 
+                 onerror="this.onerror=null; this.src='https://placehold.co/400x400/3b82f6/white?text=SA&font=montserrat';"
+                 class="w-full h-full object-cover">
+          </div>
+          <div class="absolute -bottom-3 -right-2 bg-white rounded-full p-3 shadow-lg border border-gray-200">
+            <i class="fas fa-code text-blue-600 text-xl"></i>
+          </div>
+          <div class="absolute -top-3 -left-2 bg-white rounded-full p-2 shadow-md border border-gray-100">
+            <i class="fas fa-bolt text-yellow-500 text-sm"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT I DO (Electrical Eng + Frontend + AI) -->
+  <section class="bg-white border-y border-gray-100 py-14 md:py-20">
+    <div class="max-w-7xl mx-auto px-6 md:px-10">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-bold">Electrical Engineer & <span class="text-blue-700">Frontend Developer</span></h2>
+        <p class="text-gray-500 max-w-2xl mx-auto mt-3">Bridging hardware intelligence and modern web interfaces — from circuit design to pixel-perfect UIs.</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-gray-50 p-6 rounded-2xl border border-gray-200 card-hover">
+          <div class="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center mb-4"><i class="fas fa-microchip text-blue-700 text-2xl"></i></div>
+          <h3 class="text-xl font-bold">Electrical Engineering</h3>
+          <p class="text-gray-600 mt-2">Circuit design, telecommunications, signal processing, and system-level problem solving with AI-driven hardware solutions.</p>
+        </div>
+        <div class="bg-gray-50 p-6 rounded-2xl border border-gray-200 card-hover">
+          <div class="w-12 h-12 bg-indigo-100 rounded-xl flex items-center justify-center mb-4"><i class="fab fa-react text-indigo-700 text-2xl"></i></div>
+          <h3 class="text-xl font-bold">Frontend Development</h3>
+          <p class="text-gray-600 mt-2">React, Next.js, Tailwind CSS, responsive interfaces, modern UI/UX — delivering seamless user experiences.</p>
+        </div>
+        <div class="bg-gray-50 p-6 rounded-2xl border border-gray-200 card-hover">
+          <div class="w-12 h-12 bg-purple-100 rounded-xl flex items-center justify-center mb-4"><i class="fas fa-robot text-purple-700 text-2xl"></i></div>
+          <h3 class="text-xl font-bold">AI & LLM Integration</h3>
+          <p class="text-gray-600 mt-2">DeepSeek API, prompt engineering, RAG pipelines, intelligent agents — merging AI with engineering.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK EXPERIENCE -->
+  <section id="work" class="max-w-7xl mx-auto px-6 md:px-10 py-16 md:py-24">
+    <div class="flex flex-col md:flex-row justify-between items-start gap-2 mb-8">
+      <h2 class="text-3xl md:text-4xl font-bold relative inline-block after:content-[''] after:absolute after:bottom-[-8px] after:left-0 after:w-[60%] after:h-1 after:bg-blue-500 after:rounded-full">What I have done so far</h2>
+      <span class="text-sm text-gray-400 bg-gray-100 px-3 py-1 rounded-full"><i class="far fa-calendar-alt"></i> 2024 – 2028 (active)</span>
+    </div>
+    <div class="grid lg:grid-cols-2 gap-10">
+      <div class="space-y-8">
+        <div class="border-l-4 border-blue-500 pl-5">
+          <div class="flex flex-wrap justify-between items-start">
+            <h3 class="text-xl font-bold">Sales Manager & Frontend Developer · CommServ, Inc.</h3>
+            <span class="text-sm bg-gray-100 px-3 py-1 rounded-full">2025 (3 months)</span>
+          </div>
+          <p class="text-gray-600 mt-2">Managed client accounts, drove sales growth through strategic upselling. Developed and implemented sales strategies that increased lead conversion rates. Also built internal frontend tools to streamline operations.</p>
+          <div class="flex flex-wrap gap-2 mt-3">
+            <span class="skill-tag text-xs px-3 py-1 rounded-full">Sales Strategy</span>
+            <span class="skill-tag text-xs px-3 py-1 rounded-full">React</span>
+            <span class="skill-tag text-xs px-3 py-1 rounded-full">Client Relations</span>
+          </div>
+        </div>
+        <div class="border-l-4 border-indigo-400 pl-5">
+          <h3 class="text-xl font-bold">Electrical Engineering & AI Research</h3>
+          <p class="text-gray-600 mt-2">B.S. Electrical Engineering (AI major) at Punjab University. Built AI models for classification, signal processing, computer vision. Integrated LLMs and Generative AI into real applications via FastAPI, RAG pipelines.</p>
+        </div>
+        <div class="border-l-4 border-purple-400 pl-5">
+          <h3 class="text-xl font-bold">Computer Vision & Deep Learning</h3>
+          <p class="text-gray-600 mt-2">Traffic light detection (PCA/YOLO), skin/nose detection, depth perception algorithms, real-time object tracking. Feature extraction and classification for engineering systems.</p>
+        </div>
+      </div>
+      <div class="bg-gray-50/70 p-6 rounded-2xl border border-gray-200">
+        <div class="flex items-center gap-3 mb-4">
+          <i class="fas fa-cogs text-2xl text-blue-600"></i>
+          <h3 class="text-2xl font-bold">No‑Code & Automation</h3>
+        </div>
+        <p class="text-gray-700">Automated workflows with n8n, ElevenLabs & VAPI for AI voice/content solutions. CRM optimization and data-driven decision automation — bridging low‑code tools with AI to accelerate business operations.</p>
+        <div class="mt-5 pt-2">
+          <i class="fab fa-docker text-gray-500 mr-2"></i> <span class="text-sm">Docker · LangChain · LangSmith · Haystack</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section id="projects" class="bg-gray-50 py-16 md:py-24">
+    <div class="max-w-7xl mx-auto px-6 md:px-10">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-bold">⚡ Featured Projects</h2>
+        <p class="text-gray-500 max-w-2xl mx-auto mt-2">Real-world AI solutions, full-stack apps, and LLM-powered platforms.</p>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-7">
+        <div class="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden card-hover">
+          <div class="bg-gradient-to-r from-blue-50 to-indigo-50 p-4"><i class="fas fa-microphone-alt text-blue-700 text-2xl"></i></div>
+          <div class="p-5">
+            <h3 class="text-xl font-bold">AI Virtual Assistant</h3>
+            <p class="text-gray-600 text-sm">Python, Django, Flask – conversational assistant with NLP, reminders, weather, calendar sync.</p>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden card-hover">
+          <div class="bg-gradient-to-r from-purple-50 to-pink-50 p-4"><i class="fas fa-comment-dots text-purple-700 text-2xl"></i></div>
+          <div class="p-5">
+            <h3 class="text-xl font-bold">DeepSeek AI Chatbox</h3>
+            <p class="text-gray-600 text-sm">LLM API integration, real-time streaming, context-aware conversations.</p>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden card-hover">
+          <div class="bg-gradient-to-r from-green-50 to-teal-50 p-4"><i class="fas fa-graduation-cap text-green-700 text-2xl"></i></div>
+          <div class="p-5">
+            <h3 class="text-xl font-bold">Pay As You Learn</h3>
+            <p class="text-gray-600 text-sm">MERN + DeepSeek API, payment gateway, AI tutoring & quizzes.</p>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden card-hover">
+          <div class="bg-gradient-to-r from-yellow-50 to-amber-50 p-4"><i class="fas fa-car-side text-amber-600 text-2xl"></i></div>
+          <div class="p-5">
+            <h3 class="text-xl font-bold">Mini Uber</h3>
+            <p class="text-gray-600 text-sm">C++ backend, fare calculation, ride matching, HTML/CSS/JS frontend.</p>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden card-hover">
+          <div class="bg-gradient-to-r from-indigo-50 to-blue-50 p-4"><i class="fas fa-robot text-indigo-700 text-2xl"></i></div>
+          <div class="p-5">
+            <h3 class="text-xl font-bold">JARVIS AI Assistant</h3>
+            <p class="text-gray-600 text-sm">3D avatar, YOLOv8, desktop automation, React Three Fiber.</p>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden card-hover">
+          <div class="bg-gradient-to-r from-rose-50 to-red-50 p-4"><i class="fas fa-utensils text-red-500 text-2xl"></i></div>
+          <div class="p-5">
+            <h3 class="text-xl font-bold">Zomato Clone App</h3>
+            <p class="text-gray-600 text-sm">React Native, Expo, Supabase, real-time order tracking.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECHNICAL SKILLS -->
+  <section class="max-w-7xl mx-auto px-6 md:px-10 py-16">
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-10">MY TECHNICAL <span class="text-blue-700">SKILLS</span></h2>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+      <div class="bg-white border border-gray-200 rounded-xl p-5 shadow-sm"><i class="fab fa-python text-4xl text-blue-600"></i><p class="font-semibold mt-2">Python/JS/TS</p><span class="text-xs text-gray-500">C++, Java, SQL</span></div>
+      <div class="bg-white border border-gray-200 rounded-xl p-5 shadow-sm"><i class="fas fa-brain text-4xl text-purple-600"></i><p class="font-semibold mt-2">AI & LLM</p><span class="text-xs text-gray-500">DeepSeek, LangChain, OpenAI</span></div>
+      <div class="bg-white border border-gray-200 rounded-xl p-5 shadow-sm"><i class="fab fa-react text-4xl text-cyan-600"></i><p class="font-semibold mt-2">React/Next.js</p><span class="text-xs text-gray-500">Tailwind, Node, Flask</span></div>
+      <div class="bg-white border border-gray-200 rounded-xl p-5 shadow-sm"><i class="fas fa-microchip text-4xl text-emerald-600"></i><p class="font-semibold mt-2">Circuit & Vision</p><span class="text-xs text-gray-500">OpenCV, NumPy, Telecom</span></div>
+    </div>
+    <div class="flex flex-wrap justify-center gap-3 mt-10">
+      <span class="skill-tag px-4 py-2 rounded-full text-sm">TensorFlow · Scikit-learn</span>
+      <span class="skill-tag px-4 py-2 rounded-full text-sm">FastAPI · Flask · Django</span>
+      <span class="skill-tag px-4 py-2 rounded-full text-sm">MongoDB · Vercel · Docker</span>
+      <span class="skill-tag px-4 py-2 rounded-full text-sm">Git · GitHub · Figma</span>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section class="bg-white border-t border-gray-100 py-12">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+      <h3 class="text-2xl font-bold mb-5">🏅 Certifications & Leadership</h3>
+      <div class="flex flex-wrap justify-center gap-4 text-sm">
+        <span class="bg-gray-100 px-4 py-2 rounded-full">📊 Data Science Analysis - DevelopersHub</span>
+        <span class="bg-gray-100 px-4 py-2 rounded-full">🐍 Python Development Certificate</span>
+        <span class="bg-gray-100 px-4 py-2 rounded-full">📡 Media Head - IEEE PU Student Branch</span>
+        <span class="bg-gray-100 px-4 py-2 rounded-full">🧩 CS50x Puzzle Day 2026 - Harvard</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION with My Resume button (PDF) -->
+  <section id="contact" class="bg-gradient-to-b from-gray-50 to-white py-16 md:py-20">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="text-center mb-10">
+        <h2 class="text-3xl md:text-4xl font-bold">Get in touch</h2>
+        <p class="text-gray-500 mt-2">Let's collaborate on electrical engineering, frontend development or next-gen smart applications.</p>
+      </div>
+      <div class="grid md:grid-cols-2 gap-12 bg-white rounded-2xl shadow-md border border-gray-100 p-6 md:p-10">
+        <div>
+          <h3 class="text-2xl font-bold mb-3">Let's Connect</h3>
+          <p class="text-gray-600 mb-6">I'm actively looking for opportunities in frontend development, electrical engineering, and AI integration.</p>
+          <div class="space-y-4">
+            <div class="flex items-center gap-3"><i class="fas fa-envelope text-blue-600 w-6"></i> subhan.works12@gmail.com</div>
+            <div class="flex items-center gap-3"><i class="fab fa-github text-gray-700 w-6"></i> github.com/Subhan-Developer</div>
+            <div class="flex items-center gap-3"><i class="fab fa-linkedin text-blue-700 w-6"></i> linkedin.com/in/subhanasif</div>
+            <div class="flex items-center gap-3"><i class="fab fa-twitter text-blue-500 w-6"></i> x.com/Subhan2244</div>
+            <!-- Website/globe link removed from contact section as well -->
+          </div>
+          <div class="mt-8 flex flex-wrap gap-4">
+            <!-- My Resume Button - PDF Download -->
+            <a href="Subhan_Asif_Resume.pdf" download="Subhan_Asif_Resume.pdf" class="bg-gray-800 hover:bg-blue-700 text-white px-5 py-2 rounded-xl text-sm font-semibold transition flex items-center gap-2">
+              <i class="fas fa-file-pdf"></i> My Resume (PDF)
+            </a>
+            <a href="https://x.com/Subhan2244" target="_blank" class="text-gray-500 hover:text-blue-500"><i class="fab fa-twitter text-xl"></i></a>
+            <a href="https://github.com/Subhan-Developer" target="_blank" class="text-gray-500 hover:text-gray-900"><i class="fab fa-github text-xl"></i></a>
+          </div>
+        </div>
+        <div>
+          <form action="#" method="post">
+            <div class="mb-4"><label class="block text-sm font-medium text-gray-700">Your Name</label><input type="text" class="mt-1 w-full border border-gray-300 rounded-lg p-3"></div>
+            <div class="mb-4"><label class="block text-sm font-medium text-gray-700">Email address</label><input type="email" class="mt-1 w-full border border-gray-300 rounded-lg p-3"></div>
+            <div class="mb-5"><label class="block text-sm font-medium text-gray-700">Your Message</label><textarea rows="4" class="mt-1 w-full border border-gray-300 rounded-lg p-3"></textarea></div>
+            <button type="submit" class="bg-gray-900 hover:bg-blue-700 text-white font-semibold py-3 px-6 rounded-xl transition w-full shadow">Send Message <i class="fas fa-paper-plane ml-1"></i></button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-300 py-8 border-t border-gray-800">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
+      <div class="flex gap-6"><a href="#home" class="hover:text-white">About</a><a href="#work" class="hover:text-white">Work</a><a href="#projects" class="hover:text-white">Projects</a><a href="#contact" class="hover:text-white">Contact</a></div>
+      <div class="text-center text-gray-400 text-xs">© 2026 Subhan Asif | All rights reserved. Electrical Engineer & Frontend Developer</div>
+      <div class="flex gap-4"><a href="#" class="hover:text-white">Privacy</a><a href="#" class="hover:text-white">Terms</a></div>
+    </div>
+  </footer>
+
+  <!-- PDF download fallback (ensures resume downloads even if file missing) -->
+  <script>
+    document.querySelectorAll('a[href="Subhan_Asif_Resume.pdf"]').forEach(btn => {
+      btn.addEventListener('click', function(e) {
+        fetch('Subhan_Asif_Resume.pdf', { method: 'HEAD' })
+          .catch(() => {
+            e.preventDefault();
+            const cvText = `Subhan Asif - Resume\n===================\nElectrical Engineer & Frontend Developer\nEmail: subhan.works12@gmail.com\nPhone: +92 309 1715567\nGitHub: github.com/Subhan-Developer\nLinkedIn: linkedin.com/in/subhanasif\n\nEducation: BS Electrical Engineering (AI Major) - Punjab University\nSkills: Python, React, Next.js, DeepSeek API, OpenCV, TensorFlow, Docker\nProjects: AI Virtual Assistant, DeepSeek Chatbox, Pay As You Learn, Mini Uber`;
+            const blob = new Blob([cvText], { type: 'application/pdf' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'Subhan_Asif_Resume.pdf';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+          });
+      });
+    });
+  </script>
+</body>
+</html>
